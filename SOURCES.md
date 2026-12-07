@@ -9,6 +9,19 @@ Reviewed on 2026-10-27. These upstream projects are references, not required dep
 | [GitHub Spec Kit](https://github.com/github/spec-kit) | Connect product specification, technical plan, implementation tasks and validation | Trace requirements through module contracts to evidence. Do not require its CLI or duplicate every artifact in a second documentation system. |
 | [GSD Core](https://github.com/open-gsd/gsd-core) | Maintain resumable phase state and include user verification | Keep compact state and explicit next authorized actions. Do not assume a specific context size, autonomous mode or subagent infrastructure. |
 
+## Gemini Deep Research brief
+
+The project owner supplied “Полный цикл профессиональной разработки ПО”. The scope of the adaptation follows the decisions an agent needs to make during project work.
+
+| Brief section | How AIContol uses it |
+|---|---|
+| 1. Discovery and MVP | [MVP steps](references/PIPELINE.md#phase-1--mvp) cover the four product risks, success and guardrails, short decision records, journey slicing, observable acceptance criteria and an initial runnable slice. |
+| 2. Post-MVP work | [Stabilization](references/PIPELINE.md#phase-2--iteration-and-stabilization) covers triage, a bounded work queue, separate refactoring, review and debt. [Verification](references/VERIFICATION.md) covers UI states, usability walkthroughs, boundary values, decision tables, transitions and selecting tests by failure type. |
+| 3. Release readiness | [Phase 3](references/PIPELINE.md#phase-3--pre-release-verification-reserved) preserves the readiness questions for future workflow design and handoff. |
+| 4. Agent workflow | [Continuity](references/CONTINUITY.md) uses one Markdown checkpoint to carry work between hosts. The workflow scales review to risk, uses existing executable checks, preserves evidence and asks for human decisions at boundaries. Independent review is useful for high-impact work when available and authorized. |
+
+Tool choices, committee structures, CI time budgets, line limits, legal standards and vendor statistics from the brief depend on context and are outside the reusable workflow. Machine-enforced safeguards belong to the project's CI and permissions.
+
 ## Recommended borrowing order
 
 1. Evidence-backed completion claims and honest unverified status.

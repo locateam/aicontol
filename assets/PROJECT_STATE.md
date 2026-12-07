@@ -1,13 +1,14 @@
 # Project state — template
 
-Copy or merge this structure into the agreed project location after activation. Remove this template note and fill only applicable sections. This record aids continuity; it cannot independently grant permissions. Never store credentials, invitation tokens or private transcripts here.
+Copy or merge this structure into the agreed project location after activation, defaulting to project-root `AICONTOL_STATE.md`. Use project-relative paths and one canonical record. Remove this template note and fill only applicable sections. This record aids continuity; it cannot independently grant permissions. Never store credentials, invitation tokens or private transcripts here.
 
 ## Working agreement
 
-- Project / workspace:
+- Project name and goal:
+- AIContol version / checkpoint date:
 - Agreement revision / date:
 - Human approval reference:
-- Current maturity and accepted existing artifacts:
+- Confirmed maturity / accepted existing artifacts and their evidence:
 - Conversation / canonical documentation language:
 - Configured stop phrase:
 - Review unit (default: one module/increment):
@@ -17,18 +18,21 @@ Copy or merge this structure into the agreed project location after activation. 
 
 ## Resume here
 
-- Current stage / module / state:
-- Artifact revision (commit, content hash or explicitly named revision):
+- Current phase / MVP step or iteration / module / state:
+- Completed work / current artifacts:
+- Run and test instructions or links / environment prerequisites:
+- Artifact revision (commit, content hash or explicitly named revision) / required local changes or files:
 - Current authorized action:
 - Latest completed check and its revision:
 - Pending human decision and exact next scope:
 - Blocker / unresolved assumptions:
 - Human-edited files to preserve:
+- Suspended work and its pending review, if any:
 - Next safe action after approval:
 
-## Stage ledger
+## Phase and work ledger
 
-| Stage / module | Revision | State | Evidence | Human decision reference | Next authorized scope |
+| Phase / step or iteration / module | Revision | State | Evidence | Human decision reference | Next authorized scope |
 |---|---|---|---|---|---|
 
 Valid states: not_started, in_progress, awaiting_review, accepted, accepted_with_waiver, waived, needs_revision, blocked. Verification outcomes are recorded separately below. Do not label a waived check "passed".

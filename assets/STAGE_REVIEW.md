@@ -1,10 +1,10 @@
-# Stage review — template
+# Work review — template
 
 Use as a concise review packet or response outline. Do not create a permanent file for every minor message. Remove this template note.
 
 ## Target
 
-Stage, module/increment, artifact revision, reviewable file/diff/demo links.
+Phase, step or iteration, module/increment, artifact revision, reviewable file/diff/demo links.
 
 ## Result and scope
 
@@ -31,7 +31,7 @@ Remaining uncertainty, failed/waived checks, relevant trade-offs, scoped helper 
 
 ## Requested transition
 
-"Approve [stage/module/revision] and authorize [exact next stage/module/actions], or specify corrections."
+"Approve [phase/step or iteration/module/revision] and authorize [exact next scope and actions], or specify corrections."
 
 If an unresolved check requires a waiver, name that check and its consequence. Do not bundle unrelated deployment/publication permissions into routine acceptance.
 

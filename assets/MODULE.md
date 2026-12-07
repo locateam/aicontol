@@ -25,16 +25,16 @@ Use one substantive contract per meaningful module. Reuse existing contracts rat
 
 Include meaningful failure cases. Keep the observable contract independent of the implementation details being tested.
 
-## Feasibility work — stage 6
+## Feasibility work — MVP step 6
 
 - Concrete risk/question, or evidence that no prototype is needed:
-- Bounded experiment and permitted environment:
+- Bounded experiment, success threshold, stopping point and permitted environment:
 - Mock/synthetic inputs and what they cannot establish:
 - Actual findings and evidence:
 - Keep / rework / discard recommendation:
 - Human decision / waiver reference:
 
-## Implementation — stage 7
+## Implementation — MVP step 7
 
 - Proposed increments and dependency order:
 - Current authorized increment:

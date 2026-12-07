@@ -4,14 +4,14 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/locateam/aicontol?style=flat&labelColor=000000&color=6AA6DA&cacheSeconds=300)](https://github.com/locateam/aicontol/stargazers)
 [![skills.sh installs](https://skills.sh/b/locateam/aicontol)](https://www.skills.sh/locateam/aicontol/aicontol)
-[![Version: 1.0.0](https://img.shields.io/badge/version-1.0.0-DBE3E9?style=flat&labelColor=000000)](SKILL.md)
+[![Version: 2.0.0](https://img.shields.io/badge/version-2.0.0-DBE3E9?style=flat&labelColor=000000)](SKILL.md)
 [![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-FBFBF8?style=flat&labelColor=000000)](LICENSE)
 
 English · [Русский](README.ru.md)
 
 AIContol is a skill for building software with an AI agent while you review the work. The agent researches, proposes, writes code and runs checks. You decide what to build, edit the artifacts and approve each next step.
 
-Version 1.0.0. Static checks are recorded in the [validation report](evals/REPORT.md). Agent behavior has not yet been tested in fresh sessions.
+Version 2.0.0. See the [validation report](evals/REPORT.md) for static checks and behavioral trials on disposable projects.
 
 ## Install
 
@@ -47,18 +47,23 @@ The agent first agrees the process, allowed actions, language and review size wi
 
 ## How the work moves
 
-1. Agree on the process, scope of autonomy and override phrase.
-2. Clarify the problem, users and scope together.
-3. Choose the stack, architecture and engineering rules.
-4. Consolidate project documentation, decisions and state.
-5. Define module contracts, architectural sketches and work order.
-6. Run bounded experiments where feasibility is uncertain.
-7. Implement approved increments, test them and fix what fails.
-8. Verify the integrated system and review the handoff.
+1. **MVP.** Agree on how to work, define the problem, choose the architecture, consolidate documentation, define module contracts, test risky assumptions, implement in increments and verify the core journey. These are the original eight steps.
+2. **Iteration and stabilization.** Prioritize a defect or improvement, agree on what success looks like, make a small change, check the affected behavior and review the result. Repeat as needed, including after release.
+3. **Pre-release verification.** Reserved for a future workflow covering security, failures and recovery, performance, accessibility and release readiness. Run relevant project checks during MVP and iteration too.
 
-You review the result before the next stage. Experiments and implementation also have checkpoints per module or increment. Small tasks can use short stages or combined reviews when you approve that arrangement. Existing projects can reuse work you accept as already complete.
+## Adopt or resume a project
 
-An experiment answers a risk question; implementation delivers maintained behavior. Tests run during implementation as well as at the end.
+> Use $aicontol on this existing project. Inspect it and propose which phase and work item we should start with.
+
+The agent reads the relevant code, docs and evidence, then presents its proposed starting point and asks for your approval. Once confirmed, it records the phase, current work, evidence and next action in `AICONTOL_STATE.md` at the project root, or in your existing status file if you agree to reuse it.
+
+> Save an AIContol checkpoint. I want to continue this in another agent.
+
+Install AIContol in the receiving agent. Open the same project in the new environment, or copy the checkout with the checkpoint and any local files the work depends on. Then ask:
+
+> Use $aicontol and continue from the project state. Tell me what you found and wait for confirmation.
+
+The new agent compares the checkpoint with the current workspace, summarizes what is done and pending, and asks you to confirm the next action. You can also choose a different task and return to the suspended one later. See [adoption and handoff](references/CONTINUITY.md) for how the state is recovered.
 
 ## Change the plan
 
@@ -77,6 +82,7 @@ This skill is a working agreement, not a security sandbox. It cannot guarantee c
 | [SKILL.md](SKILL.md) | Activation, approvals, overrides and continuity |
 | [Style](style/STYLE.md) | Communication and review packets |
 | [Pipeline](references/PIPELINE.md) | Stage contracts and checkpoints |
+| [Verification](references/VERIFICATION.md) | How to check changes in behavior, interfaces and UI |
 | [Tool policy](references/TOOL_POLICY.md) | Helper skills, MCP tools and exceptions |
 | [Project state](assets/PROJECT_STATE.md) | Resumable state, decisions and permissions |
 | [Module contract](assets/MODULE.md) | Interfaces, risks and acceptance cases |
